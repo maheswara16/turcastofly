@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Castofly League S2 – Bracket</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Outfit:wght@400;600;700;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+
+.root{
+  font-family:'Outfit',sans-serif;
+  background: #0a1628;
+  border-radius:16px;
+  overflow:hidden;
+  position:relative;
+}
+
+.track-bg{
+  position:absolute;top:0;left:0;right:0;bottom:0;
+  overflow:hidden;pointer-events:none;z-index:0;
+}
+
+.header{
+  position:relative;z-index:2;
+  background:linear-gradient(135deg,#0d2145 0%,#1a3a6e 50%,#0d2145 100%);
+  padding:22px 20px 16px;
+  text-align:center;
+  border-bottom:3px solid #c9a227;
+}
+.hl1{
+  font-family:'Bangers',cursive;
+  font-size:42px;letter-spacing:4px;
+  color:#c9a227;
+  text-shadow:0 2px 0 #7a5a00, 0 4px 12px rgba(201,162,39,0.4);
+  line-height:1;
+}
+.hl2{
+  font-family:'Bangers',cursive;
+  font-size:20px;letter-spacing:6px;
+  color:#fff;opacity:0.9;
+  margin-top:2px;
+}
+.badge-row{
+  display:flex;justify-content:center;gap:8px;margin-top:10px;flex-wrap:wrap;
+}
+.badge{
+  font-size:11px;font-weight:700;letter-spacing:1px;
+  padding:4px 14px;border-radius:20px;
+}
+.b1{background:#c9a227;color:#0a1628;}
+.b2{background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.25);}
+
+.sub-title{
+  position:relative;z-index:2;
+  text-align:center;
+  font-family:'Bangers',cursive;
+  font-size:20px;letter-spacing:3px;
+  color:#c9a227;
+  padding:18px 0 10px;
+}
+.sub-title::before,.sub-title::after{
+  content:'';display:inline-block;
+  width:50px;height:2px;background:#c9a227;
+  vertical-align:middle;margin:0 12px;opacity:0.6;border-radius:2px;
+}
+
+.content{
+  position:relative;z-index:2;
+  padding:0 16px 20px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.card{
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,0.1);
+  background:rgba(255,255,255,0.04);
+}
+.card-head{
+  padding:10px 14px;
+  display:flex;align-items:center;gap:9px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.grp-badge{
+  width:34px;height:34px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Bangers',cursive;font-size:17px;
+  color:#0a1628;flex-shrink:0;
+}
+.grp-name{
+  font-family:'Bangers',cursive;
+  font-size:19px;letter-spacing:1.5px;color:#fff;
+}
+.grp-count{
+  margin-left:auto;font-size:10px;font-weight:700;
+  color:rgba(255,255,255,0.4);letter-spacing:0.5px;
+}
+.card-body{padding:6px 12px 10px;}
+.player{
+  display:flex;align-items:center;gap:8px;
+  padding:6px 0;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.player:last-child{border-bottom:none;}
+.pnum{
+  font-size:10px;font-weight:800;
+  color:rgba(255,255,255,0.25);
+  width:14px;text-align:right;flex-shrink:0;
+}
+.pdot{width:6px;height:6px;border-radius:50%;flex-shrink:0;}
+.pname{
+  font-size:12.5px;font-weight:600;color:rgba(255,255,255,0.88);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+.footer{
+  position:relative;z-index:2;
+  background:#0d2145;
+  border-top:2px solid #c9a227;
+  padding:10px;text-align:center;
+  font-size:11px;font-weight:700;letter-spacing:1.5px;
+  color:rgba(255,255,255,0.4);
+}
+</style>
+</head>
+<body>
+
+<div class="root">
+
+<svg class="track-bg" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" style="position:absolute;top:0;left:0;width:100%;height:100%;">
+  <circle cx="60" cy="80" r="1.5" fill="#c9a227" opacity="0.5"/>
+  <circle cx="200" cy="40" r="1" fill="#fff" opacity="0.3"/>
+  <circle cx="400" cy="60" r="1.5" fill="#fff" opacity="0.2"/>
+  <circle cx="600" cy="30" r="1" fill="#c9a227" opacity="0.4"/>
+  <circle cx="750" cy="100" r="2" fill="#fff" opacity="0.2"/>
+  <circle cx="100" cy="200" r="1" fill="#c9a227" opacity="0.3"/>
+  <circle cx="700" cy="250" r="1.5" fill="#fff" opacity="0.15"/>
+  <circle cx="350" cy="180" r="1" fill="#c9a227" opacity="0.25"/>
+  <circle cx="500" cy="130" r="1" fill="#fff" opacity="0.2"/>
+  <circle cx="650" cy="450" r="1.5" fill="#c9a227" opacity="0.2"/>
+  <circle cx="80" cy="550" r="1" fill="#fff" opacity="0.15"/>
+  <circle cx="720" cy="700" r="1.5" fill="#c9a227" opacity="0.2"/>
+  <circle cx="300" cy="800" r="1" fill="#fff" opacity="0.1"/>
+  <path d="M 0 820 Q 200 700 400 750 Q 600 800 800 680" stroke="#c9a227" stroke-width="1.5" fill="none" opacity="0.08"/>
+  <path d="M 0 840 Q 200 720 400 770 Q 600 820 800 700" stroke="#c9a227" stroke-width="0.8" fill="none" opacity="0.05"/>
+  <rect x="0" y="860" width="800" height="40" fill="#0d3020" opacity="0.4"/>
+  <rect x="0" y="870" width="800" height="4" fill="#1a6040" opacity="0.5"/>
+  <path d="M 30 30 Q 30 0 60 0 Q 90 0 90 30 Q 90 55 75 65 L 75 72 L 45 72 L 45 65 Q 30 55 30 30 Z" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.12"/>
+  <path d="M 770 870 Q 770 840 800 840" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.1"/>
+  <polygon points="740,45 745,60 760,60 748,69 753,84 740,75 727,84 732,69 720,60 735,60" fill="#c9a227" opacity="0.12"/>
+  <polygon points="50,850 53,860 63,860 55,866 58,876 50,870 42,876 45,866 37,860 47,860" fill="#c9a227" opacity="0.1"/>
+</svg>
+
+<div class="header">
+  <div class="hl1">CASTOFLY LEAGUE</div>
+  <div class="hl2">SEASON 2 · UMAMUSUME PRETTY DERBY</div>
+  <div class="badge-row">
+    <span class="badge b1">GRUP LIST</span>
+    <span class="badge b2">54 PESERTA · 6 GRUP</span>
+    <span class="badge b2">START EVENT 20–31 JUNI</span>
+  </div>
+</div>
+
+<div class="sub-title">PEMBAGIAN GRUP</div>
+
+<div class="content">
+
+  <!-- GRUP A -->
+  <div class="card" style="border-top:3px solid #e8b800">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#e8b800;color:#0a1628">A</div>
+      <span class="grp-name" style="color:#e8b800">GRUP A</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">Chikidon</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">Umak-skorvia</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">CF-KojiroSatou</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">Kuro</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">CF-umawidow</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">CF-MSal</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">CF-KeenoOO</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">CF-Riandyz</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#e8b800;opacity:0.7"></div><span class="pname">「UA」｜Hikari ◎</span></div>
+    </div>
+  </div>
+
+  <!-- GRUP B -->
+  <div class="card" style="border-top:3px solid #3b9eff">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#3b9eff;color:#fff">B</div>
+      <span class="grp-name" style="color:#3b9eff">GRUP B</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">CF-Noyaa. AT</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">CF - YamatoMaya</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">Drks 113</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">CF - JEKK</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">DhilPo</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">[BOG] Aetheria2</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">Keyshyaaa</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">MK Veinsora</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#3b9eff;opacity:0.7"></div><span class="pname">CF-Zenn</span></div>
+    </div>
+  </div>
+
+  <!-- GRUP C -->
+  <div class="card" style="border-top:3px solid #c84fff">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#c84fff;color:#fff">C</div>
+      <span class="grp-name" style="color:#c84fff">GRUP C</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Siggurd</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">4K Nabe</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">[HCM] Ochi</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">CF - HEL1XIUM</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Hitagii</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Exudin</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Andrinard</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Rango</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#c84fff;opacity:0.7"></div><span class="pname">Alter_Udin</span></div>
+    </div>
+  </div>
+
+  <!-- GRUP D -->
+  <div class="card" style="border-top:3px solid #22c97a">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#22c97a;color:#0a1628">D</div>
+      <span class="grp-name" style="color:#22c97a">GRUP D</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">EXU MARK</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">CF-R4M</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">sweeney</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">CF-Venis</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">RE: Belaf</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">AjudanWowok</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">ZZR-Alexander</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">Brian</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#22c97a;opacity:0.7"></div><span class="pname">Kinnkagari</span></div>
+    </div>
+  </div>
+
+  <!-- GRUP E -->
+  <div class="card" style="border-top:3px solid #ff6b3b">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#ff6b3b;color:#fff">E</div>
+      <span class="grp-name" style="color:#ff6b3b">GRUP E</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">[JP] Nikaa</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">CF-DUTZzz</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">CF•YuanZiqFBpro</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">Parisu</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">Stellar</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">CF - AkuSatone</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">Rint.Tsumugi</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">Cf-Miho</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#ff6b3b;opacity:0.7"></div><span class="pname">CF-KojiroSatou</span></div>
+    </div>
+  </div>
+
+  <!-- GRUP F -->
+  <div class="card" style="border-top:3px solid #ff3fa4">
+    <div class="card-head">
+      <div class="grp-badge" style="background:#ff3fa4;color:#fff">F</div>
+      <span class="grp-name" style="color:#ff3fa4">GRUP F</span>
+      <span class="grp-count">9 peserta</span>
+    </div>
+    <div class="card-body">
+      <div class="player"><span class="pnum">1</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">UMAK-YUSHA</span></div>
+      <div class="player"><span class="pnum">2</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">Yurnero</span></div>
+      <div class="player"><span class="pnum">3</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">Kurona</span></div>
+      <div class="player"><span class="pnum">4</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">UMAK-Oksora</span></div>
+      <div class="player"><span class="pnum">5</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">lucas</span></div>
+      <div class="player"><span class="pnum">6</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">Zect</span></div>
+      <div class="player"><span class="pnum">7</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">Mike</span></div>
+      <div class="player"><span class="pnum">8</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">[EC3] WeHorse</span></div>
+      <div class="player"><span class="pnum">9</span><div class="pdot" style="background:#ff3fa4;opacity:0.7"></div><span class="pname">MK Veinsora</span></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">UMA CASTOFLY LEAGUE · LIVE: Exudin_CH · koh4kuu</div>
+
+</div>
+
+</body>
+</html>
